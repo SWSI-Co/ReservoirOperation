@@ -1,4 +1,4 @@
-# ReservoirOperation (SDP and SDIDP)
+# SDP and SDIDP Reservoir Operation
 An Adaptive Reservoir Operation Model for Stochastic Demand-Inflow Planning
 
 (MATLAB Codes)
