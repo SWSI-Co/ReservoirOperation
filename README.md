@@ -1,6 +1,8 @@
 
-# An Adaptive Reservoir Operation Model for Stochastic Demand-Inflow Planning
+# An Adaptive Bayesian Stochastic Demand-Inflow Planning Model for Reservoir Operation in Non-Stationary Condition
 
-(MATLAB Codes)
+(MATLAB R2024b Codes) 
 
-Yousefi, H., Alimohammadi, S., Moridi, A. (2026). Yousefi, H., Alimohammadi, S. & Moridi, A. An Adaptive Reservoir Operation Model for Stochastic Demand-Inflow Planning. Water Resour Manage 40, 230 (2026). https://link.springer.com/article/10.1007/s11269-026-04533-2
+1- Extract all filles in a folder 
+2- Prepare inputs (*.xlsx files)
+3- Set configurations of ABSDIDP model in RUN_UNCERTAINTY.m and Run it.
